@@ -1,0 +1,5 @@
+Git
+
+("git pull") para puxar atualizações do remoto
+(git commit -m "Minhas alterações") commit né baby
+("git push -u origin nomeDaBranch") enviar pro remoto

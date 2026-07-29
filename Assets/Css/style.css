@@ -3,10 +3,10 @@ body{
     top: 0;
     left: 0;
     position: relative;
-    height: 110vh;
+    height: 200vh;  
 }
 .header1{
-    background-color: gray;
+    background-color: transparent;
     margin: 0;
     top: 0;
     left: 0;
@@ -17,7 +17,9 @@ body{
     justify-self: center;
     height: 60px;
     display: flex;
-    background-color: rgb(135, 141, 222);
+  /*  background-color: rgb(135, 141, 222);*/
+    background-color: transparent;
+    z-index: 0;
 }
 .btn{
     width: 80px;
@@ -58,10 +60,10 @@ body{
 .apresentacao{
     display: flex;
     justify-self: center;
-    background-color: red;
+    background-color: transparent;
 }
 .description{
-    background-color: blue;
+    background-color: transparent;
     width: 500px;
 }
 .description p{
@@ -96,6 +98,47 @@ body{
     display: grid;
     grid-template-rows: 445px;
 }
-.main2{
-    
+/*Configurações bolhas*/
+
+.containerBolhas{
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;  
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+    background-color: blue;
+}
+.bolhas{
+    position: absolute;
+    display: flex;
+}
+.bolhas span{
+    width: 30px;
+    height: 30px;
+    background: #e5ff00;
+    margin: 0 4px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #e5ff0044,
+    0 0 50px #e5ff00,
+    0 0 100px #e5ff00;
+    animation: animar calc(70s / var(--i)) linear infinite;
+}
+
+@keyframes animar{
+    0% {
+        transform: translateY(100vh) scale(0);
+    }
+    100% {
+        transform: translateY(-10) scale(1);
+    }
+}
+
+.bolhas span:nth-of-type(even) {
+    background: #2dc3ff;
+    box-shadow: 0 0 0 10px #2dc3ff44,
+    0 0 50px #2dc3ff,
+    0 0 100px #2dc3ff;
 }
