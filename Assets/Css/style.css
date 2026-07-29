@@ -58,6 +58,9 @@ body{
     margin-left: 5px;
     transition: 0.3s;
 }
+.main1{
+    margin-top: 20px;
+}
 .apresentacao{
     display: flex;
     justify-self: center;   
@@ -109,6 +112,7 @@ body{
 .iconTool{
     height: 50px;
     width: 50px;
+    margin: 0;
 }
 /*Configurações bolhas*/
 
@@ -152,4 +156,43 @@ body{
     box-shadow: 0 0 0 10px #2dc3ff44,
     0 0 50px #2dc3ff,
     0 0 100px #2dc3ff;
+}
+
+/*Carossel*/
+
+.carousel{
+    margin: 100px auto;
+    width: 90px;
+    height:80px;
+    border: 5px solid red;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background-color: gray;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+    
+}
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    animation: spin 3s infinite linear;
+}
+.card{
+    height: 25px;
+    width: 25px;
+    background: rgba(0, 0, 0, 0);
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin{
+    from {
+        translate: 0;
+    }
+    to {
+        translate: -100%;
+    }
 }
