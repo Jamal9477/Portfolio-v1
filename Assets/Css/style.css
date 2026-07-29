@@ -20,6 +20,7 @@ body{
   /*  background-color: rgb(135, 141, 222);*/
     background-color: transparent;
     z-index: 0;
+    position: fixed;
 }
 .btn{
     width: 80px;
@@ -59,8 +60,11 @@ body{
 }
 .apresentacao{
     display: flex;
-    justify-self: center;
-    background-color: transparent;
+    justify-self: center;   
+    background-color: rgba(0, 0, 0, 0.45);
+    filter: blur(20deg);
+    border-radius: 30px;
+    gap: 20px;
 }
 .description{
     background-color: transparent;
@@ -93,10 +97,18 @@ body{
     font-size: 15px;
     background: linear-gradient(to left, #848484, #c5c5c5);
 }
-.main1{
+.subMain{
     z-index: 0;
     display: grid;
     grid-template-rows: 445px;
+    background-color: red;
+}
+.Dv{
+    text-align: center; 
+}
+.iconTool{
+    height: 50px;
+    width: 50px;
 }
 /*Configurações bolhas*/
 
